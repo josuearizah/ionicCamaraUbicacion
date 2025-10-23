@@ -1,0 +1,23 @@
+.fecha-small {
+  font-size: 0.8em;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.foto-container {
+  text-align: center;
+
+  ion-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+}
+
+.ubicacion-container {
+  .ubicacion-texto {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 0.5rem;
+  }
+}
